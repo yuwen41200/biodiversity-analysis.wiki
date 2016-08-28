@@ -1,5 +1,3 @@
-# Biodiversity Analysis 程式介紹 #
-
 ## 目標 ##
 
 * 路殺資料分析
