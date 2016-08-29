@@ -17,17 +17,17 @@
 
 ## 設計理念 ##
 
-* 由於 Python 在統計、分析方面擁有豐富的第三方函式庫，而且又能夠跨平台，故採用 Python 撰寫
+* 由於 Python 在統計、分析方面擁有豐富的第三方函式庫，故採用 Python 撰寫
 
   在此程式中，我們結合了資料視覺化（data visualization）與量化分析，讓使用者能夠一眼掌握資料的分佈，同時也能夠得到精確的數據。
 
-* 透過 [PyQt](https://www.riverbankcomputing.com/software/pyqt/intro) 建立圖形化使用者介面，方便生物學家乃至於一般大眾使用
+* 透過 [PyQt](https://www.riverbankcomputing.com/software/pyqt/) 建立圖形化使用者介面，方便生物學家乃至於一般大眾使用
 
-  Qt 是一套優秀的跨平台應用程式框架，而 PyQt 是 Qt 的 Python 綁定（binding）。由於最新版的 Qt 尚未提供原生的 GTK+ 介面外觀（look and feel），我們決定採用 PyQt 5.6 版。
+  Qt 是一套優秀的跨平台應用程式框架，而 PyQt 則是 Qt 的 Python 綁定（binding）。由於最新版的 Qt 尚未提供原生的 GTK+ 介面外觀（look and feel），我們決定採用 PyQt 5.6 版。
 
 * 使用 MVC 架構，讓程式未來的擴展更簡便
 
-  我們採用軟體工程中常用的 MVC (model–view–controller) 架構，將一個大專案模組化成小元件，藉此增加程式碼的可讀性與可維護性。
+  我們採用軟體工程中常用的 MVC (model–view–controller) 架構，將一個大專案模組化為眾多小元件，藉此增加程式碼的可讀性與可維護性。
 
 * 加入多執行緒、多行程等平行化技術，提昇程式的執行效率
 
