@@ -40,55 +40,47 @@
 
 * 空間分析：空間分佈圖
 
-  - 功能：將出現物種點在 *OpenStreetMap* 提供的地圖上，藉由不同顏色區別物種，不同半徑則表示該筆紀錄所觀測到的個體數量。
-  - 實做：透過 [`QWebEngineView`](http://doc.qt.io/qt-5/qwebengineview.html) 使用 *Chromium* 內嵌網頁，再透過 [Folium](https://github.com/python-visualization/folium) 使用 *Leaflet* 將 *OpenStreetMap* 的 tile 畫在網頁上。
+  - 功能：將物種紀錄點在 *OpenStreetMap* 提供的地圖上，藉由不同顏色區別物種，不同半徑表示該筆紀錄所觀測到的個體數量。
+  - 實做：透過 [QWebEngineView](http://doc.qt.io/qt-5/qwebengineview.html) 使用 *Chromium* 內嵌網頁，再透過 [Folium](https://github.com/python-visualization/folium) 使用 *Leaflet* 將 *OpenStreetMap* 的圖磚（tile）畫在網頁上。
 
 * 空間分析：空間相關度
 
-  - 功能：利用物種之間的 [郝斯多夫距離 (Hausdorff distance)](http://goo.gl/XMHYdK) 衡量他們在空間上的相關性。
+  - 功能：透過物種之間的 [郝斯多夫距離（Hausdorff distance）](http://goo.gl/XMHYdK)衡量牠們在空間上的相關性。
 
 * 時間分析：時間分佈圖
 
-  - 功能：將出現物種點在一個橫軸為月份、縱軸為年份的座標上，並如同空間分佈一般，藉由不同顏色區別物種、不同點半徑顯示物種數量。研究者可藉此觀察不同物種出現月份、年份、數量之間的關係。
-  - 實做：使用 `matplotlib` 提供的函式庫，畫出類似 [Github punch card](https://github.com/yuwen41200/biodiversity-analysis/graphs/punch-card) 的視覺化呈現。
+  - 功能：將出現物種點在一個橫軸為月份、縱軸為年份的座標上，並如同空間分佈圖一般，藉由不同顏色區別物種，不同半徑表示該筆紀錄所觀測到的個體數量。研究者可藉此推論各物種最頻繁出沒的季節為何、族群大小逐年增減的情形。
+  - 實做：使用 [matplotlib](http://matplotlib.org/) 提供的函式庫，作出類似 [GitHub punch card](https://github.com/yuwen41200/biodiversity-analysis/graphs/punch-card) 的視覺化呈現。
 
 * 時間分析：時間相關度
 
-  - 功能：透過物種之間的 [柯爾莫諾夫-斯米爾諾夫檢驗 (Kolmogorov–Smirnov test)](http://goo.gl/bxtsp3) 估計時間分佈的相關性。
-  - 實做：使用 `scipy` 提供之 [`ks_2samp`](http://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.stats.ks_2samp.html) 來檢測兩個時間分佈之間的靠近程度。
+  - 功能：透過物種之間的 [柯爾莫諾夫—斯米爾諾夫檢驗（Kolmogorov-Smirnov test）](http://goo.gl/bxtsp3)估算時間分佈的相關性。
+  - 實做：使用 [SciPy](http://scipy.org/) 提供的 [ks_2samp](http://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.stats.ks_2samp.html) 來檢測兩個時間分佈之間的靠近程度。
 
 * 共現分析：共現相關度
 
-  - 功能：找出整個資料集中無論在時間上或空間上都有很大相關性的物種。
-  - 實做：枚舉所有觀察紀錄，挑選出相關性夠大的紀錄，對其做時間與空間的加權與正規化（normalization），藉此歸納出哪些物種在空間上與時間上皆有極大的相關性。
+  - 功能：找出整份資料集中無論在時間上或空間上都有很大的相關性的物種。
+  - 實做：枚舉所有觀測紀錄，挑選出相關性夠大的紀錄，對其做時間與空間的加權與正規化（Normalization），藉此歸納出哪些物種在空間上與時間上皆有極大的相關性。
 
-## 技術架構 ##
-
-#### MVC
-
-
-#### 多線程
-
- 
 ## 未來願景 ##
 
 * 避免將整份資料集全部載入記憶體
 * 改善效能瓶頸
-* 使用生態學界慣用的分析統計方法
+* 使用生態學界慣用的分析、統計方法
 
-# 路殺資料 DwC-A 製作 #
+# 輔助工具 #
 
-### 目標  
+## 目標 ##
 
-將路殺資料集製作成 DwC-A 格式，另附上圖庫與輔助網頁，方便生態學家探索。
+將台灣路殺觀測資料製作成 DwC-A 格式，另附上路殺照片與輔助網頁，方便生態學家探索。
 
-### 輔助工具 ###
+## 說明 ##
 
 * utils / image-tagger
 
-  - 功能：將任意圖片加上 CC 授權圖標與授權說明的浮水印，並且將圖片縮放至指定大小。
-  - 實做：在 `bash` 腳本中呼叫 *ImageMagick* 的子程式，透過多次迭代，將指定功能不斷加進結果圖片中。
+  - 功能：將任意圖片加上指定的 CC 授權圖標與授權說明的浮水印，並且將圖片縮放至指定大小。
+  - 實做：在 `bash` 腳本中呼叫 *ImageMagick* 的子程式，透過多次迭代，將指定功能不斷加進輸出圖片中。
 
 * utils / roadkill-packer
-  - 功能：對於從路殺資料庫提取出來的 CSV 檔中的每一筆紀錄，下載 [*roadkill.tw*](https://roadkill.tw/) 上相對應的圖片檔，運用上一個輔助工具在圖片上加上授權資訊。此外，將所有資料包裝成 DwC-A 格式，研究人員可以將這份資料集發佈到他們的 [Integrated Publishing Toolkit (IPT)](http://www.gbif.org/ipt)，甚至是整個 [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org/) 網絡。最後，將整份資料集整理成一份 HTML 檔，方便使用者直接透過瀏覽器探索資料。
-  - 實做：
+
+  - 功能：對於從路殺資料庫提取出來的 CSV 檔中的每一筆紀錄，下載 [*roadkill.tw*](https://roadkill.tw/) 上相對應的圖片檔，利用上述工具在圖片上加上授權資訊。此外，將所有資料包裝成 DwC-A 格式，研究人員可以將這份資料集發佈到他們的 [Integrated Publishing Toolkit (IPT)](http://www.gbif.org/ipt)，甚至是整個 [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org/) 網絡。最後，將整份資料集整理成一份 HTML 檔，方便使用者直接透過瀏覽器探索資料。
