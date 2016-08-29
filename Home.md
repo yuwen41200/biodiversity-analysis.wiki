@@ -49,7 +49,7 @@
 
 * 時間分析：時間分佈圖
 
-  - 功能：將出現物種點在一個橫軸為月份、縱軸為年份的座標上，並如同空間分佈圖一般，藉由不同顏色區別物種，不同半徑表示該筆紀錄所觀測到的個體數量。研究者可藉此推論各物種最頻繁出沒的季節為何、族群大小逐年增減的情形。
+  - 功能：將物種紀錄點在一個橫軸為月份、縱軸為年份的座標上，並如同空間分佈圖一般，藉由不同顏色區別物種，不同半徑表示該筆紀錄所觀測到的個體數量。研究者可藉此推論各物種最頻繁出沒的季節為何、族群大小逐年增減的情形等。
   - 實做：使用 [matplotlib](http://matplotlib.org/) 提供的函式庫，作出類似 [GitHub punch card](https://github.com/yuwen41200/biodiversity-analysis/graphs/punch-card) 的視覺化呈現。
 
 * 時間分析：時間相關度
@@ -60,7 +60,7 @@
 * 共現分析：共現相關度
 
   - 功能：找出整份資料集中無論在時間上或空間上都有很大的相關性的物種。
-  - 實做：枚舉所有觀測紀錄，挑選出相關性夠大的紀錄，對其做時間與空間的加權與正規化（Normalization），藉此歸納出哪些物種在空間上與時間上皆有極大的相關性。
+  - 實做：枚舉所有觀測紀錄，挑選出相關性夠大的紀錄，對其做時間與空間的加權與正規化（normalization），藉此歸納出哪些物種在空間上與時間上皆有極大的相關性。
 
 ## 未來願景 ##
 
@@ -83,4 +83,4 @@
 
 * utils / roadkill-packer
 
-  - 功能：對於從路殺資料庫提取出來的 CSV 檔中的每一筆紀錄，下載 [台灣野生動物路死觀察網](https://roadkill.tw/) 上相對應的照片檔，並利用上述工具在照片中加上授權資訊。此外，將所有資料包裝成 DwC-A 格式，研究者可以將這份資料集發佈到他們的 [Integrated Publishing Toolkit (IPT)](http://www.gbif.org/ipt)，甚至是整個 [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org/) 網絡。最後，將整份資料集整理成一份 HTML 檔，方便使用者直接透過瀏覽器探索資料。
+  - 功能：對於從路殺資料庫提取出來的 CSV 檔中的每一筆紀錄，下載 [台灣野生動物路死觀察網](https://roadkill.tw/) 上相對應的照片檔，並利用上述工具在照片中加上授權資訊。此外，將所有資料包裝成 DwC-A 格式，研究者可以將這份資料集發佈到他們單位的 [Integrated Publishing Toolkit (IPT)](http://www.gbif.org/ipt)，甚至是整個 [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org/) 網絡。最後，將整份資料集整理成一份 HTML 檔，方便使用者直接透過瀏覽器探索資料。
