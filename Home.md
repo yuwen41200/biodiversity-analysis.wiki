@@ -29,7 +29,7 @@
 
 ## 特色 ##
 
-* 物種分類階層呈現
+* 物種分類階層查詢
 
   - 功能：自動查詢物種的各個分類階層（界、門、綱、目、科、屬、種）。
   - 實做：自動在背景開啟新的執行緒，查詢 [GBIF API](http://www.gbif.org/developer/registry)，得到 *GBIF* 提供的資料。如果查詢失敗，就直接忽略。此功能需要用到網路。
@@ -70,7 +70,7 @@
 
 # 輔助工具 #
 
-輔助工具根目錄：utils
+輔助工具根目錄：[utils](https://github.com/yuwen41200/biodiversity-analysis/tree/master/utils)
 
 ## 目標 ##
 
@@ -82,7 +82,7 @@
 
 * utils / image-tagger
 
-  - 功能：將任意圖片加上指定的 CC 授權圖標與授權說明的浮水印，並且將圖片縮放至指定大小。
+  - 功能：將任意圖片加上指定的 CC 授權圖標與授權說明的浮水印，並且將圖片縮放至指定的大小。
   - 實做：在 Bash 腳本中呼叫 *ImageMagick* 子程式，透過多次迭代，將指定功能不斷加進輸出圖片中。
 
 * utils / roadkill-packer
