@@ -21,7 +21,7 @@
 
   在此程式中，我們結合了資料視覺化（data visualization）與量化分析，讓使用者能夠一眼掌握資料的分佈，同時也能夠得到精確的數據。
 
-* 透過 [PyQt](https://www.riverbankcomputing.com/software/pyqt/) 建立圖形化使用者介面，方便生物學家乃至於一般大眾使用
+* 透過 [PyQt](https://www.riverbankcomputing.com/software/pyqt/) 建立圖形化使用者介面，方便生態學家乃至於一般大眾使用
 
   [Qt](https://www.qt.io/) 是一套優秀的跨平台應用程式框架，而 PyQt 則是 Qt 的 Python 綁定（binding）。由於最新版的 Qt 尚未提供原生的 GTK+ 介面外觀（look and feel），我們決定採用 PyQt 5.6 版。
 
