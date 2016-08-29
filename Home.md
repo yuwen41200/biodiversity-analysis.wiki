@@ -60,8 +60,8 @@
 ## 技術架構 ##
 
 #### MVC
-我們採用軟體工程中常用的 `MVC (Model–view–controller)` 將一個大專案模組化成小元件，藉此增加程式碼的可讀性與可維護性。
- 
+我們採用軟體工程中常用的 MVC (Model–view–controller) 將一個大專案模組化成小元件，藉此增加程式碼的可讀性與可維護性。
+
 #### 多線程
 此程式必須同時進行許多運算，例如：網路 API 查詢、計算共現相關度、呈現內嵌網頁與 GUI 的 Event loop。這些運算本身都有一定的複雜度，也有可能會出其不意的爛掉。我們不希望其中一個元件爛掉而導致整個程式的崩解；我們也不希望其中一個元件佔用其他元件的計算資源，造成其他元件無法進行。為了滿足這些需求，我們將他們分開在不同的線程，並且確保他們可以互相傳遞訊息。
  
@@ -78,5 +78,5 @@
   - 實做：在 `bash` 腳本中呼叫 *ImageMagick* 的程式，透過不斷的迭代，將指定功能不斷加進結果圖片中。
 
 * utils / roadkill-packer
-  - 功能：對於從路殺資料庫提取出來的 CSV 檔中的每一筆紀錄，下載 *roadkill.tw* 上相對應的圖片檔，應用上一個輔助工具在圖片上加上授權資訊。此外，將所有資料包裝成 DwC-A 格式，研究人員可以將這份資料集發佈到他們的 [Integrated Publishing Toolkit (IPT)](http://www.gbif.org/ipt)，甚至是整個 [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org/) 網絡。最後，將整份資料集整理成一份 HTML 檔，方便使用者直接透過瀏覽器探索資料。
+  - 功能：對於從路殺資料庫提取出來的 CSV 檔中的每一筆紀錄，下載 [*roadkill.tw*](https://roadkill.tw/) 上相對應的圖片檔，應用上一個輔助工具在圖片上加上授權資訊。此外，將所有資料包裝成 DwC-A 格式，研究人員可以將這份資料集發佈到他們的 [Integrated Publishing Toolkit (IPT)](http://www.gbif.org/ipt)，甚至是整個 [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org/) 網絡。最後，將整份資料集整理成一份 HTML 檔，方便使用者直接透過瀏覽器探索資料。
   - 實做：
