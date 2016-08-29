@@ -23,7 +23,7 @@
 
 * 透過 [PyQt](https://www.riverbankcomputing.com/software/pyqt/) 建立圖形化使用者介面，方便生物學家乃至於一般大眾使用
 
-  Qt 是一套優秀的跨平台應用程式框架，而 PyQt 則是 Qt 的 Python 綁定（binding）。由於最新版的 Qt 尚未提供原生的 GTK+ 介面外觀（look and feel），我們決定採用 PyQt 5.6 版。
+  [Qt](https://www.qt.io/) 是一套優秀的跨平台應用程式框架，而 PyQt 則是 Qt 的 Python 綁定（binding）。由於最新版的 Qt 尚未提供原生的 GTK+ 介面外觀（look and feel），我們決定採用 PyQt 5.6 版。
 
 * 使用 MVC 架構，讓程式未來的擴展更簡便
 
