@@ -78,5 +78,5 @@
   - 實做：在 `bash` 腳本中呼叫 *ImageMagick* 的程式，透過不斷的迭代，將指定功能不斷加進結果圖片中。
 
 * utils / roadkill-packer
-  - 功能：對於從路殺資料庫提取出來的 CSV 檔中的每一筆紀錄，下載 *roadkill.tw* 上相對應的圖片檔，應用上一個輔助工具在圖片上加上授權資訊。此外，將該 CSV 檔轉換成一份 HTML 檔，方便使用者直接透過瀏覽器探索此資料集。最後，將所有資料包裝成 DwC-A 格式，研究人員可以將這份資料集發佈到他們的 [Integrated Publishing Toolkit (IPT)](http://www.gbif.org/ipt)，甚至是整個 [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org/) 網絡。
+  - 功能：對於從路殺資料庫提取出來的 CSV 檔中的每一筆紀錄，下載 *roadkill.tw* 上相對應的圖片檔，應用上一個輔助工具在圖片上加上授權資訊。此外，將所有資料包裝成 DwC-A 格式，研究人員可以將這份資料集發佈到他們的 [Integrated Publishing Toolkit (IPT)](http://www.gbif.org/ipt)，甚至是整個 [Global Biodiversity Information Facility (GBIF)](http://www.gbif.org/) 網絡。最後，將整份資料集整理成一份 HTML 檔，方便使用者直接透過瀏覽器探索資料。
   - 實做：
