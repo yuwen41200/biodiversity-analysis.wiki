@@ -3,7 +3,7 @@
 程式 GitHub 首頁：https://github.com/yuwen41200/biodiversity-analysis
 
 本文作者：陳耘志、蒲郁文  
-授權條款：TBA
+授權條款：[創用 CC 姓名標示-非商業性 4.0 國際](https://creativecommons.org/licenses/by-nc/4.0/deed.zh_TW)
 
 ## 目標 ##
 
