@@ -38,7 +38,7 @@
 * 物種分類階層查詢
 
   - 功能：自動查詢物種的各個分類階層（界、門、綱、目、科、屬、種）。
-  - 實做：自動在背景開啟新的執行緒，查詢 [GBIF API](http://www.gbif.org/developer/registry)，得到 *GBIF* 提供的分類階層資料。如果查詢失敗，就直接忽略。此功能需要用到網路。
+  - 實作：自動在背景開啟新的執行緒，查詢 [GBIF API](http://www.gbif.org/developer/registry)，得到 *GBIF* 提供的分類階層資料。如果查詢失敗，就直接忽略。此功能需要用到網路。
 
 * 物種篩選
 
@@ -47,7 +47,7 @@
 * 空間分析：空間分佈圖
 
   - 功能：將物種紀錄點在 *OpenStreetMap* 提供的地圖上，藉由不同顏色區別物種，不同半徑表示該筆紀錄所觀測到的個體數量。
-  - 實做：透過 [QWebEngineView](http://doc.qt.io/qt-5/qwebengineview.html) 使用 *Chromium* 內嵌網頁，再透過 [Folium](https://github.com/python-visualization/folium) 使用 *Leaflet* 將 *OpenStreetMap* 的圖磚（tile）畫在網頁上。
+  - 實作：透過 [QWebEngineView](http://doc.qt.io/qt-5/qwebengineview.html) 使用 *Chromium* 內嵌網頁，再透過 [Folium](https://github.com/python-visualization/folium) 使用 *Leaflet* 將 *OpenStreetMap* 的圖磚（tile）畫在網頁上。
 
 * 空間分析：空間相關度
 
@@ -56,17 +56,17 @@
 * 時間分析：時間分佈圖
 
   - 功能：將物種紀錄點在一個橫軸為月份、縱軸為年份的座標上，並如同空間分佈圖一般，藉由不同顏色區別物種，不同半徑表示該筆紀錄所觀測到的個體數量。研究者可藉此推論各物種最頻繁出沒的季節為何、族群大小逐年增減的情形等。
-  - 實做：使用 [matplotlib](http://matplotlib.org/) 提供的函式庫，做出類似 [GitHub punch card](https://github.com/yuwen41200/biodiversity-analysis/graphs/punch-card) 的視覺化呈現。
+  - 實作：使用 [matplotlib](http://matplotlib.org/) 提供的函式庫，做出類似 [GitHub punch card](https://github.com/yuwen41200/biodiversity-analysis/graphs/punch-card) 的視覺化呈現。
 
 * 時間分析：時間相關度
 
   - 功能：透過物種之間的 [柯爾莫諾夫—斯米爾諾夫檢驗（Kolmogorov-Smirnov test）](http://goo.gl/bxtsp3)估算時間分佈的相關性。
-  - 實做：使用 [SciPy](http://scipy.org/) 提供的 [ks_2samp](http://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.stats.ks_2samp.html) 來檢測兩個時間分佈之間的靠近程度。
+  - 實作：使用 [SciPy](http://scipy.org/) 提供的 [ks_2samp](http://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.stats.ks_2samp.html) 來檢測兩個時間分佈之間的靠近程度。
 
 * 共現分析：共現相關度
 
   - 功能：找出整份資料集中無論在時間上或空間上都有很大的相關性的物種。
-  - 實做：自動在背景開啟新的行程，枚舉所有觀測紀錄，挑選出相關性夠大的紀錄，對其做時間與空間的加權與正規化（normalization），藉此歸納出哪些物種在空間上與時間上皆有極大的相關性。為了提供更流暢的使用體驗，只有在使用者切換到共現分析頁面後才會開始計算共現相關度。若資料集有任何變更，共現相關度也會自動重新計算。
+  - 實作：自動在背景開啟新的行程，枚舉所有觀測紀錄，挑選出相關性夠大的紀錄，對其做時間與空間的加權與正規化（normalization），藉此歸納出哪些物種在空間上與時間上皆有極大的相關性。為了提供更流暢的使用體驗，只有在使用者切換到共現分析頁面後才會開始計算共現相關度。若資料集有任何變更，共現相關度也會自動重新計算。
 
 ## 未來願景 ##
 
@@ -89,7 +89,7 @@
 * utils / image-tagger
 
   - 功能：將任意圖片加上指定的 CC 授權圖標與授權說明的浮水印，並且將圖片縮放至指定的大小。
-  - 實做：在 Bash 腳本中呼叫 *ImageMagick* 子程式，透過多次迭代，將指定功能不斷加進輸出圖片中。
+  - 實作：在 Bash 腳本中呼叫 *ImageMagick* 子程式，透過多次迭代，將指定功能不斷加進輸出圖片中。
 
 * utils / roadkill-packer
 
